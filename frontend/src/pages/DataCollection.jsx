@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { CalendarRange, CheckCircle2, Database, Download, FileUp, Info, LogIn, LogOut, RefreshCw, Sparkles, Table2 } from 'lucide-react'
+import { CalendarRange, CheckCircle2, Database, Download, FileUp, Info, RefreshCw, Sparkles, Table2 } from 'lucide-react'
 import { api } from '../services/api'
 import { useAsync } from '../hooks/useAsync'
 import { useApp } from '../context/AppContext'
@@ -31,7 +31,7 @@ function PreviewTable({ stage }) {
 }
 
 export default function DataCollection() {
-  const { isAdmin, runAsAdmin, openLogin, adminLogout } = useApp()
+  const { runAsAdmin } = useApp()
   const status = useAsync(api.dataStatus, [])
   const [stage, setStage] = useState('raw')
   const [busy, setBusy] = useState(false)
@@ -47,7 +47,7 @@ export default function DataCollection() {
     try { const res = await runAsAdmin(fn); setDone(message + (res?.note ? ' ' + res.note : '')); status.reload(); setVersion((v) => v + 1) }
     catch (e) { setError(e.message) } finally { setBusy(false) }
   }
-  // step 1: read the file's columns (asks for the admin login if needed) -> step 2: the student/admin confirms the mapping -> import
+  // step 1: read the file's columns (asks for the admin login if needed) -> step 2: the admin confirms the mapping -> import
   const onFile = async (f) => {
     if (!f) return
     setBusy(true); setError(''); setDone('')
@@ -62,7 +62,6 @@ export default function DataCollection() {
       <PageHeader title="Job Data Collection" subtitle="Module 1 - Load job-market data from a CSV file. A sample dataset is included so the project runs immediately; an administrator can upload a new one at any time."
         actions={<>
           {status.data?.database && <Badge tone="blue">Database: {status.data.database}</Badge>}
-          {isAdmin ? <button className="btn btn-outline btn-sm" onClick={adminLogout}><LogOut size={14} /> Admin: log out</button> : <button className="btn btn-outline btn-sm" onClick={openLogin}><LogIn size={14} /> Admin login</button>}
           <a className="btn btn-outline" href={api.sampleCsvUrl}><Download size={16} /> Download sample CSV</a>
         </>} />
       <Async state={status}>{(d) => (

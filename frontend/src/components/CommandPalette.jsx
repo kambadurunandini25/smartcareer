@@ -6,7 +6,7 @@ import { useApp } from '../context/AppContext'
 // Ctrl/Cmd + K quick navigation. `pages` comes from the layout so the menu stays in one place.
 export default function CommandPalette({ pages, onClose }) {
   const navigate = useNavigate()
-  const { toggleTheme, setOnboarded, setChatOpen } = useApp()
+  const { toggleTheme, setOnboarded, setChatOpen, sessionRole } = useApp()
   const [q, setQ] = useState('')
   const [active, setActive] = useState(0)
   const inputRef = useRef(null)
@@ -14,12 +14,12 @@ export default function CommandPalette({ pages, onClose }) {
   const items = useMemo(() => {
     const all = [
       ...pages.map((p) => ({ label: p.label, icon: p.icon, run: () => navigate(p.to), group: 'Go to' })),
-      { label: 'Ask the Career Counsellor', icon: Bot, run: () => setChatOpen(true), group: 'Actions' },
+      ...(sessionRole === 'student' ? [{ label: 'Ask the Career Counsellor', icon: Bot, run: () => setChatOpen(true), group: 'Actions' }] : []),
       { label: 'Toggle dark / light mode', icon: Moon, run: toggleTheme, group: 'Actions' },
-      { label: 'Restart onboarding', icon: RotateCcw, run: () => setOnboarded(false), group: 'Actions' },
+      ...(sessionRole === 'student' ? [{ label: 'Restart onboarding', icon: RotateCcw, run: () => setOnboarded(false), group: 'Actions' }] : []),
     ]
     return all.filter((i) => i.label.toLowerCase().includes(q.toLowerCase()))
-  }, [q, pages, navigate, toggleTheme, setOnboarded, setChatOpen])
+  }, [q, pages, navigate, toggleTheme, setOnboarded, setChatOpen, sessionRole])
 
   useEffect(() => { inputRef.current?.focus() }, [])
   useEffect(() => setActive(0), [q])

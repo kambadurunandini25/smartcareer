@@ -51,7 +51,9 @@ copy .env.example .env
 Then edit `.env` with Notepad. If there is no `.env` file the defaults are used (SQLite, admin password `admin123`).
 
 ### Admin login
-Uploading a dataset, reloading the sample, and changing the skill dictionary need the **admin password** (a dialog appears when needed; everything else is public). Default: `admin123`. **Change it** by setting `ADMIN_PASSWORD=...` in `backend\.env` and restarting the backend.
+Open the dashboard to choose **Student** or **Admin** sign-in. Students can create an account with their name, email, and a password (minimum 8 characters), then sign in with those credentials. Accounts are stored in the configured database. The signed-in session expires after 8 hours. Students see career, market, and profile tools; the data pipeline and dataset management are available only to admins.
+
+Admins use the **admin password** (set with `ADMIN_PASSWORD` in `backend\.env`; default: `admin123`). Uploading a dataset, reloading the sample, and changing the skill dictionary remain admin-only. **Change the default password** before using the app beyond local development.
 
 ### Using MySQL instead of SQLite
 SQLite needs no setup and is the default. For MySQL:
@@ -106,7 +108,7 @@ jupyter notebook
 ## Assumptions to mention in your review
 - Data is simulated. Real postings rarely state proficiency, so the **target level** for a role is a documented rule: Intermediate for skills in 60%+ of the role's postings, Beginner otherwise (`pipeline/requirements.py`).
 - The Career Counsellor does not use a language model. It answers career questions about this project; for other topics it says so. An LLM can be put behind `CareerCounsellorAgent.answer()` later without changing the API.
-- The admin login is a simple password with a signed token. Student accounts (per-user profiles) are not included; the profile and roadmap progress are stored for one student (in the browser, profile also in the database).
+- Student accounts use salted PBKDF2 password hashes. Career profile and roadmap progress are not yet isolated per student account; the optional profile API currently stores one shared profile record.
 
 ## API (open http://localhost:8000/docs for the full list)
-`/api/data/*` (status, upload, preview, cleaning report, skill dictionary, analytics) - `/api/trends/overview` - `/api/forecast/roles`, `/api/forecast/skills` - `/api/student/*` (options, skill-gap, recommendations, roadmap, career-paths) - `/api/counsellor/chat` - `/api/resume/*` - `/api/profile` - `/api/auth/login`
+`/api/data/*` (status, upload, preview, cleaning report, skill dictionary, analytics) - `/api/trends/overview` - `/api/forecast/roles`, `/api/forecast/skills` - `/api/student/*` (options, skill-gap, recommendations, roadmap, career-paths) - `/api/counsellor/chat` - `/api/resume/*` - `/api/profile` - `/api/auth/login`, `/api/auth/student/*`

@@ -1,5 +1,5 @@
-import { useNavigate } from 'react-router-dom'
-import { Briefcase, Flame, Gauge, ListChecks, Target } from 'lucide-react'
+import { Link, useNavigate } from 'react-router-dom'
+import { Briefcase, Database, Flame, Gauge, ListChecks, Target } from 'lucide-react'
 import { Bar, BarChart, CartesianGrid, Cell, Legend, Line, LineChart, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { api } from '../services/api'
 import { useAsync } from '../hooks/useAsync'
@@ -10,7 +10,51 @@ import { TREND_TONE } from '../components/ForecastParts'
 const STATUS_COLOR = { have: '#38d9a9', below: '#ffc078', missing: '#f59fb5' }
 
 export default function Dashboard() {
-  const { profile, updateProfile } = useApp()
+  const { sessionRole } = useApp()
+  return sessionRole === 'admin' ? <AdminDashboard /> : <StudentDashboard />
+}
+
+function AdminDashboard() {
+  const dataset = useAsync(api.dataStatus, [])
+  const trend = useAsync(() => api.trendOverview({}), [])
+  const skills = useAsync(api.skillForecasts, [])
+
+  return (
+    <>
+      <PageHeader title="Admin dashboard" subtitle="Manage the job-market dataset and review aggregate demand trends."
+        actions={<Link to="/data" className="btn btn-primary btn-sm"><Database size={15} /> Manage job data</Link>} />
+      <div className="grid grid-4">
+        <Async state={dataset}>{(d) => <StatCard icon={Database} tone="purple" label="Current dataset" value={d.loaded ? d.clean_rows.toLocaleString() : 0} hint={d.loaded ? d.source : 'No dataset loaded'} />}</Async>
+        <Async state={trend}>{(t) => <StatCard icon={Briefcase} tone="blue" label="Job roles analysed" value={t.roles.length} hint={`${t.total.toLocaleString()} job openings`} />}</Async>
+        <Async state={skills}>{(s) => <StatCard icon={Flame} tone="mint" label="Emerging skills" value={s.summary.Emerging} hint="Fast-growing market demand" />}</Async>
+        <Async state={dataset}>{(d) => <StatCard icon={ListChecks} tone="pink" label="Dataset skills found" value={d.loaded ? d.skills_found : 0} hint={d.loaded ? `${d.raw_rows.toLocaleString()} source rows` : 'Load a dataset to begin'} />}</Async>
+      </div>
+
+      <div className="grid grid-2 mt">
+        <Card title="Job demand trend" subtitle="Openings posted per month - top roles">
+          <Async state={trend}>{(t) => (
+            <div className="chart-box"><ResponsiveContainer><LineChart data={t.over_time.series}>
+              <CartesianGrid strokeDasharray="3 3" stroke="var(--grid)" /><XAxis dataKey="month" tick={{ fontSize: 11 }} interval={5} /><YAxis tick={{ fontSize: 11 }} />
+              <Tooltip contentStyle={ChartTooltipStyle} /><Legend wrapperStyle={{ fontSize: 11 }} />
+              {t.over_time.roles.slice(0, 5).map((role, i) => <Line key={role} dataKey={role} stroke={CHART_COLORS[i]} strokeWidth={2} dot={false} />)}
+            </LineChart></ResponsiveContainer></div>
+          )}</Async>
+        </Card>
+        <Card title="Top trending skills" subtitle="Predicted demand growth, next 12 months (%)">
+          <Async state={skills}>{(s) => s.insufficient ? <p className="muted small">Skill predictions need at least 12 months of posting dates (the loaded dataset has {s.history_months}).</p> : (
+            <div className="chart-box"><ResponsiveContainer><BarChart data={[...s.skills].sort((a, b) => b.growth_pct - a.growth_pct).slice(0, 8)} layout="vertical" margin={{ left: 20 }}>
+              <CartesianGrid strokeDasharray="3 3" stroke="var(--grid)" horizontal={false} /><XAxis type="number" tick={{ fontSize: 11 }} unit="%" /><YAxis type="category" dataKey="name" tick={{ fontSize: 12 }} width={110} />
+              <Tooltip contentStyle={ChartTooltipStyle} formatter={(value) => `+${value}%`} /><Bar dataKey="growth_pct" name="Growth" fill="#6c5ce7" radius={[0, 8, 8, 0]} />
+            </BarChart></ResponsiveContainer></div>
+          )}</Async>
+        </Card>
+      </div>
+    </>
+  )
+}
+
+function StudentDashboard() {
+  const { profile, updateProfile, account } = useApp()
   const navigate = useNavigate()
   const key = [profile.target_role, JSON.stringify(profile.skills)]
   const trend = useAsync(() => api.trendOverview({}), [])
@@ -27,7 +71,7 @@ export default function Dashboard() {
 
   return (
     <>
-      <PageHeader title={`Welcome back, ${profile.name || 'Student'}!`} subtitle={`Your career snapshot for ${profile.target_role}, calculated from the job-posting dataset (prototype data).`} />
+      <PageHeader title={`Welcome back, ${account?.role === 'admin' ? 'Administrator' : account?.name || profile.name || 'Student'}!`} subtitle={`Your career snapshot for ${profile.target_role}, calculated from the job-posting dataset (prototype data).`} />
       <div className="grid grid-4">
         <StatCard icon={Briefcase} tone="purple" label="Job roles analysed" value={trend.data ? trend.data.roles.length : '...'} hint={trend.data ? `${trend.data.total.toLocaleString()} job openings` : ''} />
         <StatCard icon={Flame} tone="blue" label="Emerging skills" value={skills.data ? skills.data.summary.Emerging : '...'} hint="Fast-growing demand" />

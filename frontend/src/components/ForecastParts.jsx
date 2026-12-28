@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { Bot, CalendarRange, CheckCircle2 } from 'lucide-react'
+import { useApp } from '../context/AppContext'
 import { Area, CartesianGrid, ComposedChart, Legend, Line, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { Badge, Card, ChartTooltipStyle } from './ui'
 
@@ -57,6 +58,7 @@ export const EVAL_NOTE = 'MAE = average error in postings per month; RMSE = like
 
 // Shown instead of the forecast when the dataset covers fewer than 12 months of posting dates.
 export function InsufficientHistory({ months, log }) {
+  const { sessionRole } = useApp()
   return (
     <>
       <Card>
@@ -64,8 +66,10 @@ export function InsufficientHistory({ months, log }) {
           <CalendarRange size={30} />
           <p><strong>Not enough history to forecast</strong></p>
           <p className="muted small" style={{ maxWidth: 560 }}>The loaded dataset covers only {months} month{months === 1 ? '' : 's'} of posting dates, and forecasting needs at least 12.
-            Trend analysis, skill gaps, recommendations and the roadmap still work. To enable predictions, load a dataset that spans a longer period (or combine several monthly files into one).</p>
-          <Link to="/data" className="btn btn-primary">Go to Job Data Collection</Link>
+            Trend analysis, skill gaps, recommendations and the roadmap still work. To enable predictions, the dataset must span a longer period (or combine several monthly files into one).</p>
+          {sessionRole === 'admin'
+            ? <Link to="/data" className="btn btn-primary">Go to Job Data Collection</Link>
+            : <p className="tiny muted">Ask an administrator to update the dataset to enable predictions.</p>}
         </div>
       </Card>
       <div className="mt"><AgentCard log={log} /></div>

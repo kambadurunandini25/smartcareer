@@ -1,7 +1,5 @@
 """
-Very small admin authentication (no extra libraries): a password gives a signed, expiring token that the frontend sends
-as  Authorization: Bearer <token>.  Only dataset upload / reload and skill-dictionary changes need it.
-FUTURE: replace with real user accounts (hashed passwords, roles) when student login is added.
+Authentication helpers for signed, expiring admin and student tokens.
 """
 import base64
 import hashlib
@@ -24,6 +22,29 @@ def check_password(password: str) -> bool:
 def create_token() -> str:
     payload = f"admin|{int(time.time()) + config.TOKEN_HOURS * 3600}"
     return base64.urlsafe_b64encode(f"{payload}|{_sign(payload)}".encode()).decode()
+
+
+def create_student_token(email: str) -> str:
+    encoded_email = base64.urlsafe_b64encode(email.encode()).decode().rstrip("=")
+    payload = f"student|{encoded_email}|{int(time.time()) + config.TOKEN_HOURS * 3600}"
+    return base64.urlsafe_b64encode(f"{payload}|{_sign(payload)}".encode()).decode()
+
+
+def student_email_from_token(token: str | None) -> str | None:
+    try:
+        role, encoded_email, exp, sig = base64.urlsafe_b64decode((token or "").encode()).decode().split("|")
+        payload = f"{role}|{encoded_email}|{exp}"
+        if role == "student" and int(exp) > time.time() and hmac.compare_digest(sig, _sign(payload)):
+            return base64.urlsafe_b64decode((encoded_email + "=" * (-len(encoded_email) % 4)).encode()).decode()
+    except Exception:
+        pass
+    return None
+
+
+def require_student(authorization: str | None = Header(default=None)) -> None:
+    token = authorization.split(" ", 1)[1] if authorization and authorization.lower().startswith("bearer ") else None
+    if student_email_from_token(token) is None:
+        raise HTTPException(status_code=401, detail="Student login required.")
 
 
 def valid_token(token: str | None) -> bool:

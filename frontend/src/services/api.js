@@ -2,10 +2,16 @@
 const BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 
 const TOKEN_KEY = 'sc_admin_token'
+const STUDENT_TOKEN_KEY = 'sc_student_token'
 export const adminToken = {
   get: () => { try { return sessionStorage.getItem(TOKEN_KEY) } catch { return null } },
   set: (t) => { try { sessionStorage.setItem(TOKEN_KEY, t) } catch { /* storage may be blocked */ } },
   clear: () => { try { sessionStorage.removeItem(TOKEN_KEY) } catch { /* ignore */ } },
+}
+export const studentToken = {
+  get: () => { try { return sessionStorage.getItem(STUDENT_TOKEN_KEY) } catch { return null } },
+  set: (t) => { try { sessionStorage.setItem(STUDENT_TOKEN_KEY, t) } catch { /* storage may be blocked */ } },
+  clear: () => { try { sessionStorage.removeItem(STUDENT_TOKEN_KEY) } catch { /* ignore */ } },
 }
 const authHeader = () => (adminToken.get() ? { Authorization: 'Bearer ' + adminToken.get() } : {})
 
@@ -50,6 +56,11 @@ async function upload(path, file, fields = {}) {
 }
 
 const post = (path, body) => request(path, { method: 'POST', body: JSON.stringify(body) })
+const studentPost = (path, body) => request(path, {
+  method: 'POST',
+  body: JSON.stringify(body),
+  headers: { Authorization: 'Bearer ' + studentToken.get() },
+})
 const qs = (params = {}) => {
   const p = new URLSearchParams()
   Object.entries(params).forEach(([k, v]) => v && p.append(k, v))
@@ -65,6 +76,10 @@ export const api = {
   careerPaths: (profile) => post('/api/student/career-paths', toPayload(profile)),
   counsellorChat: (message, profile, progress, context) => post('/api/counsellor/chat', { message, ...toPayload(profile), hours_per_week: 10, progress, context }),
   adminLogin: (password) => post('/api/auth/login', { password }),
+  adminMe: () => request('/api/auth/me'),
+  studentRegister: (name, email, password) => post('/api/auth/student/register', { name, email, password }),
+  studentLogin: (email, password) => post('/api/auth/student/login', { email, password }),
+  studentMe: () => request('/api/auth/student/me', { headers: { Authorization: 'Bearer ' + studentToken.get() } }),
   dataStatus: () => request('/api/data/status'),
   loadSample: () => post('/api/data/load-sample', {}),
   inspectDataset: (file) => upload('/api/data/inspect', file),
@@ -84,8 +99,8 @@ export const api = {
   skillForecast: (skill) => request('/api/forecast/skills/' + encodeURIComponent(skill)),
   parseResumeText: (text) => post('/api/resume/parse-text', { text }),
   parseResumeFile: (file) => upload('/api/resume/parse', file),
-  getProfile: () => request('/api/profile'),
-  saveProfile: (profile) => post('/api/profile', profile),
+  getProfile: () => request('/api/profile', { headers: { Authorization: 'Bearer ' + studentToken.get() } }),
+  saveProfile: (profile) => studentPost('/api/profile', profile),
 }
 
 // The backend only needs the target role and skills from the profile.

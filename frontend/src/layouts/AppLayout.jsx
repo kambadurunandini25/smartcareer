@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
-import { NavLink, Outlet, useLocation, Link } from 'react-router-dom'
-import { BarChart3, BookOpenCheck, Database, FileText, Flame, LayoutDashboard, Lightbulb, Map, Menu, Moon, Search, Sparkles, Sun, Target, TrendingUp, UserRound, Wand2, X } from 'lucide-react'
+import { NavLink, Outlet, useLocation, Link, Navigate } from 'react-router-dom'
+import { BarChart3, BookOpenCheck, Database, FileText, Flame, LayoutDashboard, Lightbulb, LogOut, Map, Menu, Moon, Search, Sparkles, Sun, Target, TrendingUp, UserRound, Wand2, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import Onboarding from '../components/Onboarding'
 import CommandPalette from '../components/CommandPalette'
 import CounsellorWidget from '../components/CounsellorWidget'
 import AdminLogin from '../components/AdminLogin'
+import DashboardLogin from '../components/DashboardLogin'
 
 // The sidebar follows the project workflow: data pipeline -> market insights -> student journey.
 export const NAV_GROUPS = [
@@ -34,7 +35,11 @@ export default function AppLayout() {
   const [open, setOpen] = useState(false)
   const [palette, setPalette] = useState(false)
   const { pathname } = useLocation()
-  const { profile, theme, toggleTheme, onboarded } = useApp()
+  const { profile, theme, toggleTheme, onboarded, sessionRole, account, authLoading, logout } = useApp()
+  const navGroups = sessionRole === 'admin'
+    ? NAV_GROUPS.filter((group) => group.title !== 'Student Journey')
+    : NAV_GROUPS.filter((group) => group.title !== 'Data Pipeline')
+  const visibleNav = navGroups.flatMap((group) => group.items)
 
   useEffect(() => { setOpen(false); window.scrollTo(0, 0) }, [pathname])
   useEffect(() => {
@@ -43,13 +48,22 @@ export default function AppLayout() {
     return () => window.removeEventListener('keydown', onKey)
   }, [])
 
+  if (authLoading) return <div className="auth-loading">Checking your sign-in...</div>
+  if (!sessionRole) return pathname === '/dashboard' ? <DashboardLogin /> : <Navigate to="/dashboard" replace />
+  if (sessionRole === 'student' && ['/data', '/cleaning', '/extraction'].includes(pathname)) {
+    return <Navigate to="/dashboard" replace />
+  }
+  if (sessionRole === 'admin' && ['/profile', '/resume', '/skill-gap', '/recommendations', '/roadmap'].includes(pathname)) {
+    return <Navigate to="/dashboard" replace />
+  }
+
   return (
     <div className="app-shell">
       {open && <div className="overlay" onClick={() => setOpen(false)} />}
       <aside className={`sidebar ${open ? 'open' : ''}`}>
         <Link to="/" className="brand"><span className="brand-mark"><TrendingUp size={18} /></span> Smart Career</Link>
         <nav>
-          {NAV_GROUPS.map((g) => (
+          {navGroups.map((g) => (
             <div key={g.title || 'top'}>
               {g.title && <p className="nav-title">{g.title}</p>}
               {g.items.map(({ to, label, icon: Icon }) => (
@@ -60,13 +74,15 @@ export default function AppLayout() {
             </div>
           ))}
         </nav>
-        <div className="sidebar-foot">
-          <BookOpenCheck size={18} />
-          <div>
-            <p className="tiny muted">Target role</p>
-            <p className="small"><strong>{profile.target_role}</strong></p>
+        {sessionRole === 'student' && (
+          <div className="sidebar-foot">
+            <BookOpenCheck size={18} />
+            <div>
+              <p className="tiny muted">Target role</p>
+              <p className="small"><strong>{profile.target_role}</strong></p>
+            </div>
           </div>
-        </div>
+        )}
       </aside>
 
       <div className="main-area">
@@ -81,14 +97,16 @@ export default function AppLayout() {
           <button className="icon-btn round" onClick={toggleTheme} aria-label="Toggle dark mode" title="Toggle dark mode">
             {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
           </button>
-          <Link to="/profile" className="avatar" title="Profile">{(profile.name || 'S').charAt(0).toUpperCase()}</Link>
+          <span className="badge badge-purple topbar-role">{sessionRole === 'admin' ? 'Admin' : 'Student'}</span>
+          {sessionRole === 'student' && <Link to="/profile" className="avatar" title="Profile">{(account?.name || profile.name || 'S').charAt(0).toUpperCase()}</Link>}
+          <button className="icon-btn" onClick={logout} aria-label="Sign out" title="Sign out"><LogOut size={18} /></button>
         </header>
         <main className="content"><Outlet /></main>
       </div>
-      {palette && <CommandPalette pages={NAV} onClose={() => setPalette(false)} />}
-      <CounsellorWidget />
-      <AdminLogin />
-      {!onboarded && <Onboarding />}
+      {palette && <CommandPalette pages={visibleNav} onClose={() => setPalette(false)} />}
+        {sessionRole === 'student' && <CounsellorWidget />}
+      {sessionRole === 'admin' && <AdminLogin />}
+      {sessionRole === 'student' && !onboarded && <Onboarding />}
     </div>
   )
 }

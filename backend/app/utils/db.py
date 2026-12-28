@@ -14,6 +14,14 @@ skill_dictionary = Table("skill_dictionary", metadata, Column("skill", String(10
                          Column("category", String(60), nullable=False), Column("is_core", Integer, default=0))
 pipeline_meta = Table("pipeline_meta", metadata, Column("id", Integer, primary_key=True, autoincrement=False), Column("data", BigText, nullable=False))
 profile_table = Table("profile", metadata, Column("id", Integer, primary_key=True, autoincrement=False), Column("data", BigText, nullable=False))
+student_accounts = Table(
+    "student_accounts",
+    metadata,
+    Column("id", Integer, primary_key=True, autoincrement=True),
+    Column("email", String(254), nullable=False, unique=True),
+    Column("name", String(100), nullable=False),
+    Column("password_hash", String(256), nullable=False),
+)
 
 _engine = None
 
