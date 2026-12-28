@@ -1,0 +1,1694 @@
+[
+  {
+    "id": 1,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Hyderabad",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.3,
+      "max": 6.7
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 73,
+    "growth_pct": 9.0,
+    "openings": 266,
+    "posting_date": "2026-11-04"
+  },
+  {
+    "id": 2,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Chennai",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 5.1,
+      "max": 7.3
+    },
+    "industry": "IT Services",
+    "demand_score": 70,
+    "growth_pct": 11.9,
+    "openings": 416,
+    "posting_date": "2026-11-07"
+  },
+  {
+    "id": 3,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 6.6,
+      "max": 9.1
+    },
+    "industry": "E-commerce",
+    "demand_score": 71,
+    "growth_pct": 11.1,
+    "openings": 357,
+    "posting_date": "2026-11-10"
+  },
+  {
+    "id": 4,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Bengaluru",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.3,
+      "max": 7.0
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 75,
+    "growth_pct": 8.5,
+    "openings": 198,
+    "posting_date": "2026-11-13"
+  },
+  {
+    "id": 5,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Pune",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.9,
+      "max": 7.0
+    },
+    "industry": "IT Services",
+    "demand_score": 63,
+    "growth_pct": 7.4,
+    "openings": 283,
+    "posting_date": "2026-11-16"
+  },
+  {
+    "id": 6,
+    "title": "Java Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Java",
+      "SQL",
+      "Spring Boot",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "HTML",
+      "JavaScript"
+    ],
+    "location": "Mumbai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 7.0,
+      "max": 11.3
+    },
+    "industry": "E-commerce",
+    "demand_score": 70,
+    "growth_pct": 9.6,
+    "openings": 362,
+    "posting_date": "2026-11-19"
+  },
+  {
+    "id": 7,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Bengaluru",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.4,
+      "max": 7.0
+    },
+    "industry": "IT Services",
+    "demand_score": 78,
+    "growth_pct": 14.7,
+    "openings": 164,
+    "posting_date": "2026-11-22"
+  },
+  {
+    "id": 8,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Pune",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.9,
+      "max": 7.8
+    },
+    "industry": "Startups",
+    "demand_score": 84,
+    "growth_pct": 16.9,
+    "openings": 94,
+    "posting_date": "2026-11-25"
+  },
+  {
+    "id": 9,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Mumbai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 7.2,
+      "max": 10.3
+    },
+    "industry": "Healthcare",
+    "demand_score": 84,
+    "growth_pct": 17.4,
+    "openings": 305,
+    "posting_date": "2026-11-02"
+  },
+  {
+    "id": 10,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Remote",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.3,
+      "max": 6.6
+    },
+    "industry": "IT Services",
+    "demand_score": 73,
+    "growth_pct": 14.4,
+    "openings": 277,
+    "posting_date": "2026-11-05"
+  },
+  {
+    "id": 11,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Hyderabad",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 5.3,
+      "max": 9.0
+    },
+    "industry": "Startups",
+    "demand_score": 81,
+    "growth_pct": 13.6,
+    "openings": 266,
+    "posting_date": "2026-11-08"
+  },
+  {
+    "id": 12,
+    "title": "Python Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "FastAPI",
+      "Data Structures",
+      "Testing",
+      "Docker"
+    ],
+    "location": "Chennai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 7.0,
+      "max": 11.2
+    },
+    "industry": "Healthcare",
+    "demand_score": 80,
+    "growth_pct": 14.3,
+    "openings": 320,
+    "posting_date": "2026-11-11"
+  },
+  {
+    "id": 13,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Remote",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 5.2,
+      "max": 7.3
+    },
+    "industry": "Startups",
+    "demand_score": 80,
+    "growth_pct": 13.5,
+    "openings": 166,
+    "posting_date": "2026-11-14"
+  },
+  {
+    "id": 14,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Hyderabad",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 6.5,
+      "max": 9.4
+    },
+    "industry": "E-commerce",
+    "demand_score": 85,
+    "growth_pct": 13.9,
+    "openings": 360,
+    "posting_date": "2026-11-17"
+  },
+  {
+    "id": 15,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Chennai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 8.0,
+      "max": 12.0
+    },
+    "industry": "IT Services",
+    "demand_score": 84,
+    "growth_pct": 12.5,
+    "openings": 179,
+    "posting_date": "2026-11-20"
+  },
+  {
+    "id": 16,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 5.1,
+      "max": 8.5
+    },
+    "industry": "Startups",
+    "demand_score": 74,
+    "growth_pct": 11.6,
+    "openings": 158,
+    "posting_date": "2026-11-23"
+  },
+  {
+    "id": 17,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Bengaluru",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 6.0,
+      "max": 8.4
+    },
+    "industry": "E-commerce",
+    "demand_score": 76,
+    "growth_pct": 11.2,
+    "openings": 248,
+    "posting_date": "2026-11-26"
+  },
+  {
+    "id": 18,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "HTML",
+      "CSS"
+    ],
+    "location": "Pune",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 8.1,
+      "max": 12.3
+    },
+    "industry": "IT Services",
+    "demand_score": 73,
+    "growth_pct": 12.0,
+    "openings": 255,
+    "posting_date": "2026-11-03"
+  },
+  {
+    "id": 19,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 3.4,
+      "max": 5.5
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 80,
+    "growth_pct": 11.9,
+    "openings": 334,
+    "posting_date": "2026-11-06"
+  },
+  {
+    "id": 20,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Bengaluru",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.0,
+      "max": 5.4
+    },
+    "industry": "Healthcare",
+    "demand_score": 74,
+    "growth_pct": 13.6,
+    "openings": 239,
+    "posting_date": "2026-11-09"
+  },
+  {
+    "id": 21,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Pune",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 5.8,
+      "max": 9.8
+    },
+    "industry": "E-commerce",
+    "demand_score": 75,
+    "growth_pct": 15.0,
+    "openings": 416,
+    "posting_date": "2026-11-12"
+  },
+  {
+    "id": 22,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Mumbai",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 3.5,
+      "max": 5.5
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 72,
+    "growth_pct": 14.7,
+    "openings": 179,
+    "posting_date": "2026-11-15"
+  },
+  {
+    "id": 23,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Remote",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.1,
+      "max": 5.6
+    },
+    "industry": "Healthcare",
+    "demand_score": 74,
+    "growth_pct": 15.8,
+    "openings": 247,
+    "posting_date": "2026-11-18"
+  },
+  {
+    "id": 24,
+    "title": "Data Analyst",
+    "category": "Data & AI",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Pandas",
+      "Data Visualization",
+      "Power BI",
+      "Statistics"
+    ],
+    "location": "Hyderabad",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 5.7,
+      "max": 9.4
+    },
+    "industry": "E-commerce",
+    "demand_score": 71,
+    "growth_pct": 17.7,
+    "openings": 313,
+    "posting_date": "2026-11-21"
+  },
+  {
+    "id": 25,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Mumbai",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 6.5,
+      "max": 9.7
+    },
+    "industry": "Healthcare",
+    "demand_score": 86,
+    "growth_pct": 15.7,
+    "openings": 82,
+    "posting_date": "2026-11-24"
+  },
+  {
+    "id": 26,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Remote",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 8.4,
+      "max": 11.7
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 84,
+    "growth_pct": 12.8,
+    "openings": 173,
+    "posting_date": "2026-11-01"
+  },
+  {
+    "id": 27,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Hyderabad",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 10.9,
+      "max": 15.5
+    },
+    "industry": "Startups",
+    "demand_score": 82,
+    "growth_pct": 13.7,
+    "openings": 234,
+    "posting_date": "2026-11-04"
+  },
+  {
+    "id": 28,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Chennai",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 6.7,
+      "max": 11.3
+    },
+    "industry": "Healthcare",
+    "demand_score": 83,
+    "growth_pct": 13.2,
+    "openings": 81,
+    "posting_date": "2026-11-07"
+  },
+  {
+    "id": 29,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 8.2,
+      "max": 13.2
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 77,
+    "growth_pct": 17.7,
+    "openings": 219,
+    "posting_date": "2026-11-10"
+  },
+  {
+    "id": 30,
+    "title": "Data Scientist",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Pandas",
+      "SQL",
+      "Data Visualization",
+      "NumPy"
+    ],
+    "location": "Bengaluru",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 10.6,
+      "max": 14.6
+    },
+    "industry": "Startups",
+    "demand_score": 87,
+    "growth_pct": 11.9,
+    "openings": 55,
+    "posting_date": "2026-11-13"
+  },
+  {
+    "id": 31,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Chennai",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 8.4,
+      "max": 11.9
+    },
+    "industry": "Startups",
+    "demand_score": 85,
+    "growth_pct": 25.0,
+    "openings": 162,
+    "posting_date": "2026-11-16"
+  },
+  {
+    "id": 32,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 8.7,
+      "max": 13.8
+    },
+    "industry": "IT Services",
+    "demand_score": 94,
+    "growth_pct": 27.0,
+    "openings": 278,
+    "posting_date": "2026-11-19"
+  },
+  {
+    "id": 33,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Bengaluru",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 12.8,
+      "max": 20.7
+    },
+    "industry": "Healthcare",
+    "demand_score": 87,
+    "growth_pct": 24.9,
+    "openings": 407,
+    "posting_date": "2026-11-22"
+  },
+  {
+    "id": 34,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Pune",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 7.4,
+      "max": 12.1
+    },
+    "industry": "Startups",
+    "demand_score": 89,
+    "growth_pct": 21.9,
+    "openings": 53,
+    "posting_date": "2026-11-25"
+  },
+  {
+    "id": 35,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Mumbai",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 9.8,
+      "max": 15.2
+    },
+    "industry": "IT Services",
+    "demand_score": 91,
+    "growth_pct": 23.7,
+    "openings": 406,
+    "posting_date": "2026-11-02"
+  },
+  {
+    "id": 36,
+    "title": "AI Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "TensorFlow/PyTorch",
+      "Docker",
+      "Git"
+    ],
+    "location": "Remote",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 11.9,
+      "max": 18.5
+    },
+    "industry": "Healthcare",
+    "demand_score": 95,
+    "growth_pct": 22.8,
+    "openings": 396,
+    "posting_date": "2026-11-05"
+  },
+  {
+    "id": 37,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Pune",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 8.2,
+      "max": 13.5
+    },
+    "industry": "Startups",
+    "demand_score": 90,
+    "growth_pct": 21.8,
+    "openings": 329,
+    "posting_date": "2026-11-08"
+  },
+  {
+    "id": 38,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Mumbai",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 9.6,
+      "max": 14.1
+    },
+    "industry": "IT Services",
+    "demand_score": 87,
+    "growth_pct": 21.0,
+    "openings": 75,
+    "posting_date": "2026-11-11"
+  },
+  {
+    "id": 39,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Remote",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 12.5,
+      "max": 18.4
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 87,
+    "growth_pct": 21.9,
+    "openings": 94,
+    "posting_date": "2026-11-14"
+  },
+  {
+    "id": 40,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Hyderabad",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 7.8,
+      "max": 11.5
+    },
+    "industry": "Startups",
+    "demand_score": 88,
+    "growth_pct": 21.2,
+    "openings": 262,
+    "posting_date": "2026-11-17"
+  },
+  {
+    "id": 41,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Chennai",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 8.8,
+      "max": 13.5
+    },
+    "industry": "IT Services",
+    "demand_score": 91,
+    "growth_pct": 18.6,
+    "openings": 315,
+    "posting_date": "2026-11-20"
+  },
+  {
+    "id": 42,
+    "title": "Machine Learning Engineer",
+    "category": "Data & AI",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "MLOps",
+      "Docker",
+      "SQL",
+      "NumPy",
+      "Git",
+      "Deep Learning"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 13.0,
+      "max": 19.7
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 92,
+    "growth_pct": 20.6,
+    "openings": 205,
+    "posting_date": "2026-11-23"
+  },
+  {
+    "id": 43,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Hyderabad",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.6,
+      "max": 7.5
+    },
+    "industry": "IT Services",
+    "demand_score": 69,
+    "growth_pct": 10.4,
+    "openings": 270,
+    "posting_date": "2026-11-26"
+  },
+  {
+    "id": 44,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Chennai",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.9,
+      "max": 7.4
+    },
+    "industry": "E-commerce",
+    "demand_score": 77,
+    "growth_pct": 12.7,
+    "openings": 212,
+    "posting_date": "2026-11-03"
+  },
+  {
+    "id": 45,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 6.4,
+      "max": 10.5
+    },
+    "industry": "Startups",
+    "demand_score": 70,
+    "growth_pct": 11.6,
+    "openings": 221,
+    "posting_date": "2026-11-06"
+  },
+  {
+    "id": 46,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Bengaluru",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 4.5,
+      "max": 6.6
+    },
+    "industry": "IT Services",
+    "demand_score": 77,
+    "growth_pct": 12.9,
+    "openings": 181,
+    "posting_date": "2026-11-09"
+  },
+  {
+    "id": 47,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Pune",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 5.2,
+      "max": 8.0
+    },
+    "industry": "E-commerce",
+    "demand_score": 71,
+    "growth_pct": 9.2,
+    "openings": 408,
+    "posting_date": "2026-11-12"
+  },
+  {
+    "id": 48,
+    "title": "Backend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "SQL",
+      "REST APIs",
+      "Git",
+      "Data Structures",
+      "Docker",
+      "Testing",
+      "System Design",
+      "Microservices"
+    ],
+    "location": "Mumbai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 6.8,
+      "max": 10.5
+    },
+    "industry": "Startups",
+    "demand_score": 71,
+    "growth_pct": 12.8,
+    "openings": 370,
+    "posting_date": "2026-11-15"
+  },
+  {
+    "id": 49,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Bengaluru",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 3.6,
+      "max": 5.4
+    },
+    "industry": "Startups",
+    "demand_score": 66,
+    "growth_pct": 9.8,
+    "openings": 153,
+    "posting_date": "2026-11-18"
+  },
+  {
+    "id": 50,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Pune",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 4.0,
+      "max": 5.7
+    },
+    "industry": "E-commerce",
+    "demand_score": 76,
+    "growth_pct": 12.7,
+    "openings": 282,
+    "posting_date": "2026-11-21"
+  },
+  {
+    "id": 51,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Mumbai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 5.6,
+      "max": 8.2
+    },
+    "industry": "IT Services",
+    "demand_score": 77,
+    "growth_pct": 12.5,
+    "openings": 220,
+    "posting_date": "2026-11-24"
+  },
+  {
+    "id": 52,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Remote",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 3.6,
+      "max": 5.2
+    },
+    "industry": "Startups",
+    "demand_score": 70,
+    "growth_pct": 10.6,
+    "openings": 409,
+    "posting_date": "2026-11-01"
+  },
+  {
+    "id": 53,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Hyderabad",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 3.9,
+      "max": 5.4
+    },
+    "industry": "E-commerce",
+    "demand_score": 74,
+    "growth_pct": 14.9,
+    "openings": 393,
+    "posting_date": "2026-11-04"
+  },
+  {
+    "id": 54,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Web Performance"
+    ],
+    "location": "Chennai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 5.3,
+      "max": 7.6
+    },
+    "industry": "IT Services",
+    "demand_score": 73,
+    "growth_pct": 10.9,
+    "openings": 341,
+    "posting_date": "2026-11-07"
+  },
+  {
+    "id": 55,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Remote",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 6.5,
+      "max": 10.0
+    },
+    "industry": "IT Services",
+    "demand_score": 81,
+    "growth_pct": 21.4,
+    "openings": 139,
+    "posting_date": "2026-11-10"
+  },
+  {
+    "id": 56,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Hyderabad",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 7.0,
+      "max": 10.3
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 81,
+    "growth_pct": 15.6,
+    "openings": 313,
+    "posting_date": "2026-11-13"
+  },
+  {
+    "id": 57,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Chennai",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 9.2,
+      "max": 12.6
+    },
+    "industry": "Healthcare",
+    "demand_score": 77,
+    "growth_pct": 18.8,
+    "openings": 397,
+    "posting_date": "2026-11-16"
+  },
+  {
+    "id": 58,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 6.5,
+      "max": 10.2
+    },
+    "industry": "IT Services",
+    "demand_score": 89,
+    "growth_pct": 18.4,
+    "openings": 46,
+    "posting_date": "2026-11-19"
+  },
+  {
+    "id": 59,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Bengaluru",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 7.3,
+      "max": 11.1
+    },
+    "industry": "Banking & Finance",
+    "demand_score": 84,
+    "growth_pct": 17.5,
+    "openings": 66,
+    "posting_date": "2026-11-22"
+  },
+  {
+    "id": 60,
+    "title": "Cloud Engineer",
+    "category": "Cloud & Infrastructure",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Networking",
+      "CI/CD",
+      "Python"
+    ],
+    "location": "Pune",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 9.3,
+      "max": 15.4
+    },
+    "industry": "Healthcare",
+    "demand_score": 78,
+    "growth_pct": 20.4,
+    "openings": 245,
+    "posting_date": "2026-11-25"
+  },
+  {
+    "id": 61,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Delhi NCR",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 5.2,
+      "max": 8.1
+    },
+    "industry": "IT Services",
+    "demand_score": 80,
+    "growth_pct": 7.2,
+    "openings": 116,
+    "posting_date": "2026-11-02"
+  },
+  {
+    "id": 62,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Bengaluru",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 6.4,
+      "max": 10.8
+    },
+    "industry": "Startups",
+    "demand_score": 71,
+    "growth_pct": 12.9,
+    "openings": 100,
+    "posting_date": "2026-11-05"
+  },
+  {
+    "id": 63,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Pune",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 8.4,
+      "max": 12.6
+    },
+    "industry": "E-commerce",
+    "demand_score": 79,
+    "growth_pct": 11.6,
+    "openings": 155,
+    "posting_date": "2026-11-08"
+  },
+  {
+    "id": 64,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Mumbai",
+    "experience": "Fresher (0-1 yrs)",
+    "salary_lpa": {
+      "min": 5.4,
+      "max": 8.0
+    },
+    "industry": "IT Services",
+    "demand_score": 77,
+    "growth_pct": 8.7,
+    "openings": 341,
+    "posting_date": "2026-11-11"
+  },
+  {
+    "id": 65,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Remote",
+    "experience": "Junior (1-3 yrs)",
+    "salary_lpa": {
+      "min": 6.6,
+      "max": 9.6
+    },
+    "industry": "Startups",
+    "demand_score": 79,
+    "growth_pct": 7.3,
+    "openings": 418,
+    "posting_date": "2026-11-14"
+  },
+  {
+    "id": 66,
+    "title": "Software Engineer",
+    "category": "Software Development",
+    "required_skills": [
+      "Data Structures",
+      "Problem Solving",
+      "Python",
+      "Git",
+      "SQL",
+      "System Design",
+      "Testing",
+      "REST APIs"
+    ],
+    "location": "Hyderabad",
+    "experience": "Mid-level (3-6 yrs)",
+    "salary_lpa": {
+      "min": 7.8,
+      "max": 12.6
+    },
+    "industry": "E-commerce",
+    "demand_score": 80,
+    "growth_pct": 8.2,
+    "openings": 378,
+    "posting_date": "2026-11-17"
+  }
+]

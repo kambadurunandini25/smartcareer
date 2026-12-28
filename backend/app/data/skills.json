@@ -1,0 +1,604 @@
+{
+  "Java": {
+    "demand": 88,
+    "growth": 6,
+    "difficulty": "Intermediate",
+    "weeks": 6,
+    "category": "Programming",
+    "why": "Java powers a large share of enterprise and backend systems, so it is a core requirement.",
+    "topics": [
+      {
+        "title": "Core Java and OOP revision",
+        "objective": "Write clean object-oriented programs"
+      },
+      {
+        "title": "Collections, Streams and Exceptions",
+        "objective": "Use the Java standard library confidently"
+      }
+    ]
+  },
+  "Python": {
+    "demand": 94,
+    "growth": 14,
+    "difficulty": "Beginner",
+    "weeks": 5,
+    "category": "Programming",
+    "why": "Python is the most requested language for data, AI and automation roles.",
+    "topics": [
+      {
+        "title": "Python fundamentals and data structures",
+        "objective": "Write idiomatic Python scripts"
+      },
+      {
+        "title": "Working with files, modules and virtual environments",
+        "objective": "Structure small Python projects"
+      }
+    ]
+  },
+  "JavaScript": {
+    "demand": 91,
+    "growth": 8,
+    "difficulty": "Intermediate",
+    "weeks": 5,
+    "category": "Programming",
+    "why": "JavaScript is required for almost every web role, frontend or full stack.",
+    "topics": [
+      {
+        "title": "Modern JavaScript (ES6+)",
+        "objective": "Use arrow functions, modules and async/await"
+      },
+      {
+        "title": "DOM and browser APIs",
+        "objective": "Build interactive web pages"
+      }
+    ]
+  },
+  "SQL": {
+    "demand": 90,
+    "growth": 7,
+    "difficulty": "Beginner",
+    "weeks": 3,
+    "category": "Data",
+    "why": "SQL appears in nearly every data and backend job description.",
+    "topics": [
+      {
+        "title": "SQL queries and joins",
+        "objective": "Query multiple related tables"
+      },
+      {
+        "title": "Database design and normalization",
+        "objective": "Design a clean relational schema"
+      }
+    ]
+  },
+  "Spring Boot": {
+    "demand": 92,
+    "growth": 12,
+    "difficulty": "Intermediate",
+    "weeks": 4,
+    "category": "Backend",
+    "why": "Spring Boot is frequently required in Java backend roles and helps you build production-ready applications.",
+    "topics": [
+      {
+        "title": "Spring Boot fundamentals",
+        "objective": "Create and configure a Spring Boot project"
+      },
+      {
+        "title": "Spring Data JPA and security basics",
+        "objective": "Connect an API to a database safely"
+      }
+    ]
+  },
+  "REST APIs": {
+    "demand": 89,
+    "growth": 9,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Backend",
+    "why": "REST APIs are how modern frontends, mobile apps and services talk to each other.",
+    "topics": [
+      {
+        "title": "REST principles and HTTP",
+        "objective": "Design resource-based endpoints"
+      },
+      {
+        "title": "Build and test an API",
+        "objective": "Create CRUD endpoints and test them with Postman"
+      }
+    ]
+  },
+  "Git": {
+    "demand": 86,
+    "growth": 5,
+    "difficulty": "Beginner",
+    "weeks": 1,
+    "category": "Tools",
+    "why": "Git and GitHub are expected in every software team and for your portfolio.",
+    "topics": [
+      {
+        "title": "Git basics and branching",
+        "objective": "Commit, branch and merge confidently"
+      },
+      {
+        "title": "GitHub workflow and pull requests",
+        "objective": "Collaborate on a shared repository"
+      }
+    ]
+  },
+  "Data Structures": {
+    "demand": 87,
+    "growth": 4,
+    "difficulty": "Intermediate",
+    "weeks": 6,
+    "category": "Computer Science",
+    "why": "Data structures and algorithms are tested in most technical interviews.",
+    "topics": [
+      {
+        "title": "Arrays, linked lists, stacks and queues",
+        "objective": "Implement core structures from scratch"
+      },
+      {
+        "title": "Trees, graphs and sorting",
+        "objective": "Solve medium-level interview problems"
+      }
+    ]
+  },
+  "HTML": {
+    "demand": 80,
+    "growth": 2,
+    "difficulty": "Beginner",
+    "weeks": 1,
+    "category": "Web",
+    "why": "HTML is the foundation of every web interface.",
+    "topics": [
+      {
+        "title": "Semantic HTML and forms",
+        "objective": "Build accessible page structure"
+      }
+    ]
+  },
+  "CSS": {
+    "demand": 78,
+    "growth": 3,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Web",
+    "why": "CSS lets you build responsive, professional-looking interfaces.",
+    "topics": [
+      {
+        "title": "CSS layout with Flexbox and Grid",
+        "objective": "Build responsive layouts"
+      }
+    ]
+  },
+  "React": {
+    "demand": 90,
+    "growth": 13,
+    "difficulty": "Intermediate",
+    "weeks": 5,
+    "category": "Web",
+    "why": "React is the most requested frontend library and common in full stack roles.",
+    "topics": [
+      {
+        "title": "React components, props and state",
+        "objective": "Build reusable UI components"
+      },
+      {
+        "title": "Routing, hooks and API calls",
+        "objective": "Create a multi-page React app"
+      }
+    ]
+  },
+  "Node.js": {
+    "demand": 82,
+    "growth": 9,
+    "difficulty": "Intermediate",
+    "weeks": 4,
+    "category": "Backend",
+    "why": "Node.js lets JavaScript developers build backends and full stack applications.",
+    "topics": [
+      {
+        "title": "Node.js and Express basics",
+        "objective": "Build a simple server"
+      }
+    ]
+  },
+  "FastAPI": {
+    "demand": 76,
+    "growth": 28,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Backend",
+    "why": "FastAPI is a fast-growing Python framework for building modern APIs.",
+    "topics": [
+      {
+        "title": "FastAPI routes and Pydantic models",
+        "objective": "Build validated API endpoints"
+      }
+    ]
+  },
+  "Docker": {
+    "demand": 88,
+    "growth": 18,
+    "difficulty": "Intermediate",
+    "weeks": 2,
+    "category": "DevOps",
+    "why": "Docker is widely used to package and deploy applications consistently.",
+    "topics": [
+      {
+        "title": "Docker images and containers",
+        "objective": "Containerize a small application"
+      }
+    ]
+  },
+  "AWS": {
+    "demand": 91,
+    "growth": 17,
+    "difficulty": "Intermediate",
+    "weeks": 5,
+    "category": "Cloud",
+    "why": "Cloud skills, especially AWS, are among the fastest-growing requirements.",
+    "topics": [
+      {
+        "title": "Core AWS services (EC2, S3, IAM)",
+        "objective": "Deploy an application to the cloud"
+      },
+      {
+        "title": "Networking and monitoring basics",
+        "objective": "Understand VPCs and CloudWatch"
+      }
+    ]
+  },
+  "Linux": {
+    "demand": 79,
+    "growth": 6,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Cloud",
+    "why": "Linux command-line skills are essential for servers and cloud work.",
+    "topics": [
+      {
+        "title": "Linux shell and permissions",
+        "objective": "Work comfortably in a terminal"
+      }
+    ]
+  },
+  "Kubernetes": {
+    "demand": 80,
+    "growth": 21,
+    "difficulty": "Advanced",
+    "weeks": 4,
+    "category": "DevOps",
+    "why": "Kubernetes is the standard for orchestrating containers at scale.",
+    "topics": [
+      {
+        "title": "Kubernetes core concepts",
+        "objective": "Deploy and scale a containerized app"
+      }
+    ]
+  },
+  "Terraform": {
+    "demand": 68,
+    "growth": 22,
+    "difficulty": "Intermediate",
+    "weeks": 3,
+    "category": "DevOps",
+    "why": "Infrastructure-as-code skills are increasingly expected for cloud roles.",
+    "topics": [
+      {
+        "title": "Terraform basics",
+        "objective": "Provision cloud resources from code"
+      }
+    ]
+  },
+  "Pandas": {
+    "demand": 89,
+    "growth": 11,
+    "difficulty": "Beginner",
+    "weeks": 3,
+    "category": "Data",
+    "why": "Pandas is the everyday tool for cleaning and analysing data in Python.",
+    "topics": [
+      {
+        "title": "DataFrames, filtering and grouping",
+        "objective": "Clean and summarise a dataset"
+      }
+    ]
+  },
+  "NumPy": {
+    "demand": 80,
+    "growth": 8,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Data",
+    "why": "NumPy underpins numerical computing and most machine-learning libraries.",
+    "topics": [
+      {
+        "title": "Arrays and vectorized operations",
+        "objective": "Replace slow loops with array operations"
+      }
+    ]
+  },
+  "Statistics": {
+    "demand": 84,
+    "growth": 8,
+    "difficulty": "Intermediate",
+    "weeks": 4,
+    "category": "Data",
+    "why": "Statistics helps you interpret data correctly and evaluate models.",
+    "topics": [
+      {
+        "title": "Descriptive statistics and probability",
+        "objective": "Summarise and reason about data"
+      },
+      {
+        "title": "Hypothesis testing and regression",
+        "objective": "Test ideas with data"
+      }
+    ]
+  },
+  "Excel": {
+    "demand": 74,
+    "growth": 1,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Data",
+    "why": "Excel remains a common tool for quick analysis and reporting.",
+    "topics": [
+      {
+        "title": "Excel formulas and pivot tables",
+        "objective": "Build a simple analysis report"
+      }
+    ]
+  },
+  "Power BI": {
+    "demand": 78,
+    "growth": 12,
+    "difficulty": "Beginner",
+    "weeks": 3,
+    "category": "Data",
+    "why": "Business intelligence tools like Power BI are central to Data Analyst roles.",
+    "topics": [
+      {
+        "title": "Power BI dashboards",
+        "objective": "Create an interactive dashboard"
+      }
+    ]
+  },
+  "Data Visualization": {
+    "demand": 82,
+    "growth": 10,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Data",
+    "why": "Communicating insights with clear charts is a key analyst skill.",
+    "topics": [
+      {
+        "title": "Charts with Matplotlib and Seaborn",
+        "objective": "Tell a story with data"
+      }
+    ]
+  },
+  "Machine Learning": {
+    "demand": 93,
+    "growth": 24,
+    "difficulty": "Advanced",
+    "weeks": 8,
+    "category": "AI/ML",
+    "why": "Machine learning is the core skill behind data science and AI roles.",
+    "topics": [
+      {
+        "title": "Supervised learning with scikit-learn",
+        "objective": "Train and evaluate classification and regression models"
+      },
+      {
+        "title": "Model evaluation and feature engineering",
+        "objective": "Improve models and avoid overfitting"
+      }
+    ]
+  },
+  "Deep Learning": {
+    "demand": 88,
+    "growth": 27,
+    "difficulty": "Advanced",
+    "weeks": 8,
+    "category": "AI/ML",
+    "why": "Deep learning drives modern vision, speech and language applications.",
+    "topics": [
+      {
+        "title": "Neural networks with PyTorch",
+        "objective": "Build and train a neural network"
+      },
+      {
+        "title": "CNNs and sequence models",
+        "objective": "Apply deep learning to images and text"
+      }
+    ]
+  },
+  "NLP": {
+    "demand": 85,
+    "growth": 31,
+    "difficulty": "Advanced",
+    "weeks": 5,
+    "category": "AI/ML",
+    "why": "NLP skills are in high demand as language-based AI products grow.",
+    "topics": [
+      {
+        "title": "Text processing and embeddings",
+        "objective": "Turn text into features"
+      },
+      {
+        "title": "Transformers overview",
+        "objective": "Use pre-trained language models"
+      }
+    ]
+  },
+  "TensorFlow/PyTorch": {
+    "demand": 86,
+    "growth": 23,
+    "difficulty": "Advanced",
+    "weeks": 5,
+    "category": "AI/ML",
+    "why": "Deep learning frameworks are required to build and deploy AI models.",
+    "topics": [
+      {
+        "title": "PyTorch fundamentals",
+        "objective": "Build tensors, models and training loops"
+      }
+    ]
+  },
+  "MLOps": {
+    "demand": 72,
+    "growth": 30,
+    "difficulty": "Advanced",
+    "weeks": 4,
+    "category": "AI/ML",
+    "why": "MLOps skills help you take models from notebooks to production.",
+    "topics": [
+      {
+        "title": "Model packaging and deployment",
+        "objective": "Serve a model through an API"
+      }
+    ]
+  },
+  "Testing": {
+    "demand": 77,
+    "growth": 7,
+    "difficulty": "Intermediate",
+    "weeks": 2,
+    "category": "Engineering",
+    "why": "Testing skills show that you can ship reliable code.",
+    "topics": [
+      {
+        "title": "Unit testing and test design",
+        "objective": "Write automated tests for your code"
+      }
+    ]
+  },
+  "Deployment": {
+    "demand": 81,
+    "growth": 11,
+    "difficulty": "Intermediate",
+    "weeks": 1,
+    "category": "Engineering",
+    "why": "Deploying your project proves it works outside your laptop.",
+    "topics": [
+      {
+        "title": "Deploying a web application",
+        "objective": "Publish a project online"
+      }
+    ]
+  },
+  "System Design": {
+    "demand": 83,
+    "growth": 12,
+    "difficulty": "Advanced",
+    "weeks": 5,
+    "category": "Engineering",
+    "why": "System design is expected for mid-level engineering roles and interviews.",
+    "topics": [
+      {
+        "title": "Scalable system design basics",
+        "objective": "Design a simple scalable service"
+      }
+    ]
+  },
+  "Problem Solving": {
+    "demand": 88,
+    "growth": 4,
+    "difficulty": "Intermediate",
+    "weeks": 4,
+    "category": "Computer Science",
+    "why": "Strong problem solving is evaluated in almost every technical interview.",
+    "topics": [
+      {
+        "title": "Practice problem-solving patterns",
+        "objective": "Solve problems systematically"
+      }
+    ]
+  },
+  "TypeScript": {
+    "demand": 84,
+    "growth": 19,
+    "difficulty": "Intermediate",
+    "weeks": 3,
+    "category": "Web",
+    "why": "TypeScript is increasingly the default for professional frontend teams.",
+    "topics": [
+      {
+        "title": "TypeScript types and interfaces",
+        "objective": "Add type safety to a JavaScript project"
+      }
+    ]
+  },
+  "Microservices": {
+    "demand": 79,
+    "growth": 14,
+    "difficulty": "Advanced",
+    "weeks": 4,
+    "category": "Backend",
+    "why": "Microservice architecture is common in large backend systems.",
+    "topics": [
+      {
+        "title": "Microservices fundamentals",
+        "objective": "Split a monolith into services"
+      }
+    ]
+  },
+  "MongoDB": {
+    "demand": 72,
+    "growth": 7,
+    "difficulty": "Beginner",
+    "weeks": 2,
+    "category": "Data",
+    "why": "MongoDB is a popular NoSQL database in full stack projects.",
+    "topics": [
+      {
+        "title": "MongoDB basics",
+        "objective": "Store and query documents"
+      }
+    ]
+  },
+  "Web Performance": {
+    "demand": 60,
+    "growth": 6,
+    "difficulty": "Intermediate",
+    "weeks": 2,
+    "category": "Web",
+    "why": "Fast websites improve user experience and ranking.",
+    "topics": [
+      {
+        "title": "Frontend performance basics",
+        "objective": "Measure and improve page speed"
+      }
+    ]
+  },
+  "CI/CD": {
+    "demand": 80,
+    "growth": 15,
+    "difficulty": "Intermediate",
+    "weeks": 2,
+    "category": "DevOps",
+    "why": "CI/CD pipelines automate testing and deployment.",
+    "topics": [
+      {
+        "title": "CI/CD with GitHub Actions",
+        "objective": "Automate tests and deploys"
+      }
+    ]
+  },
+  "Networking": {
+    "demand": 65,
+    "growth": 4,
+    "difficulty": "Intermediate",
+    "weeks": 3,
+    "category": "Cloud",
+    "why": "Networking fundamentals are needed to design secure cloud setups.",
+    "topics": [
+      {
+        "title": "Networking and security basics",
+        "objective": "Understand IP, DNS, HTTP and firewalls"
+      }
+    ]
+  }
+}
